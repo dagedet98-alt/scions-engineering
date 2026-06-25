@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scions Engineering</title>
+  <meta name="description" content="Ingeniería civil y tecnología aplicada. Servicios, apps, noticias y recursos para profesionales del sector AEC."/>
+  <link rel="icon" type="image/png" href="logo.png"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <img src="logo.png" alt="Scions Engineering Logo" class="nav-logo"/>
+        <span class="nav-title">Scions Engineering</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <img src="logo.png" alt="Scions Engineering" class="hero-logo"/>
+      <h1>Scions Engineering</h1>
+      <p class="hero-tagline">Ingeniería civil y tecnología, juntas en un solo lugar</p>
+      <p class="hero-desc">Recursos, noticias, aplicaciones y servicios para profesionales del sector AEC que quieren estar a la vanguardia.</p>
+      <div class="hero-buttons">
+        <a href="#servicios" class="btn-primary">Ver Servicios</a>
+        <a href="#blog" class="btn-secondary">Leer Blog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <h2 class="section-title">Servicios</h2>
+      <p class="section-subtitle">Soluciones tecnológicas para la ingeniería moderna</p>
+      <div class="cards-grid">
+
+        <div class="card">
+          <div class="card-icon">⚙️</div>
+          <h3>Apps para Ingeniería Civil</h3>
+          <p>Desarrollo de aplicaciones personalizadas para automatizar procesos de cálculo, diseño y documentación en proyectos de construcción.</p>
+          <a href="#contacto" class="card-link">Consultar →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📊</div>
+          <h3>Automatización en Excel</h3>
+          <p>Hojas de cálculo avanzadas y automatizadas para presupuestos, mediciones, cálculo estructural y gestión de proyectos.</p>
+          <a href="#contacto" class="card-link">Consultar →</a>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🏗️</div>
+          <h3>Consultoría BIM</h3>
+          <p>Implementación y optimización de flujos de trabajo BIM con Revit y AutoCAD para equipos de ingeniería y construcción.</p>
+          <a href="#contacto" class="card-link">Consultar →</a>
+        </div>
+
+        <div class="card coming-soon">
+          <div class="card-icon">🚀</div>
+          <h3>Próximamente</h3>
+          <p>Nuevos servicios en desarrollo. Síguenos en LinkedIn para enterarte primero.</p>
+          <a href="#contacto" class="card-link">Seguir novedades →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section section-alt" id="blog">
+    <div class="container">
+      <h2 class="section-title">Blog</h2>
+      <p class="section-subtitle">Noticias, tendencias y conocimiento del mundo AEC y tech</p>
+      <div class="blog-grid">
+
+        <article class="blog-card featured">
+          <div class="blog-tag">Destacado</div>
+          <h3>La revolución de la IA en la ingeniería estructural</h3>
+          <p>Cómo la inteligencia artificial está transformando los procesos de cálculo y diseño en la ingeniería civil moderna...</p>
+          <div class="blog-meta">
+            <span>📅 Junio 2026</span>
+            <span>⏱ 5 min de lectura</span>
+          </div>
+          <a href="#" class="card-link">Leer más →</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-tag">BIM</div>
+          <h3>Revit y la automatización de mediciones en obra</h3>
+          <p>Guía práctica para automatizar mediciones estructurales directamente desde tu modelo BIM...</p>
+          <div class="blog-meta">
+            <span>📅 Junio 2026</span>
+            <span>⏱ 4 min de lectura</span>
+          </div>
+          <a href="#" class="card-link">Leer más →</a>
+        </article>
+
+        <article class="blog-card">
+          <div class="blog-tag">Tech</div>
+          <h3>Realidad aumentada en obra: MetaQuest y construcción</h3>
+          <p>El futuro de la visualización de proyectos en campo usando tecnología AR...</p>
+          <div class="blog-meta">
+            <span>📅 Mayo 2026</span>
+            <span>⏱ 6 min de lectura</span>
+          </div>
+          <a href="#" class="card-link">Leer más →</a>
+        </article>
+
+      </div>
+      <div class="center-btn">
+        <a href="#" class="btn-primary">Ver todos los artículos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section class="section" id="recursos">
+    <div class="container">
+      <h2 class="section-title">Recursos</h2>
+      <p class="section-subtitle">Cursos, conferencias y herramientas seleccionadas para ingenieros</p>
+      <div class="recursos-grid">
+
+        <div class="recurso-cat">
+          <h3>🎓 Cursos Recomendados</h3>
+          <ul class="recurso-list">
+            <li><a href="#" target="_blank">Revit para Ingeniería Estructural — Autodesk</a></li>
+            <li><a href="#" target="_blank">BIM Management — Coursera</a></li>
+            <li><a href="#" target="_blank">Python para Ingenieros — Udemy</a></li>
+            <li><a href="#" target="_blank">CYPE Software — Formación oficial</a></li>
+          </ul>
+        </div>
+
+        <div class="recurso-cat">
+          <h3>🎤 Conferencias y Eventos</h3>
+          <ul class="recurso-list">
+            <li><a href="#" target="_blank">Autodesk University 2026</a></li>
+            <li><a href="#" target="_blank">BIM World — próxima edición</a></li>
+            <li><a href="#" target="_blank">Congreso Internacional de Ingeniería Civil</a></li>
+            <li><a href="#" target="_blank">Construtech Summit 2026</a></li>
+          </ul>
+        </div>
+
+        <div class="recurso-cat">
+          <h3>🛠️ Herramientas</h3>
+          <ul class="recurso-list">
+            <li><a href="#" target="_blank">Autodesk Revit</a></li>
+            <li><a href="#" target="_blank">CYPE Software</a></li>
+            <li><a href="#" target="_blank">AutoCAD</a></li>
+            <li><a href="#" target="_blank">Grasshopper + Rhino</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section-alt" id="contacto">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <p class="section-subtitle">¿Tienes un proyecto en mente? Hablemos</p>
+      <div class="contact-box">
+        <form class="contact-form">
+          <div class="form-row">
+            <input type="text" placeholder="Tu nombre" required/>
+            <input type="email" placeholder="Tu email" required/>
+          </div>
+          <input type="text" placeholder="Asunto"/>
+          <textarea placeholder="Cuéntame sobre tu proyecto..." rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Scions Engineering" class="footer-logo"/>
+          <span>Scions Engineering</span>
+        </div>
+        <p class="footer-desc">Ingeniería civil y tecnología aplicada para el mundo moderno.</p>
+        <div class="footer-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#blog">Blog</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <p class="footer-copy">© 2026 Scions Engineering. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    }
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+    // Navbar shadow on scroll
+    window.addEventListener('scroll', () => {
+      document.querySelector('.navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
